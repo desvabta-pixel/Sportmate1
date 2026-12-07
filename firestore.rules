@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Profil: hanya pemilik akun
+    match /users/{userId} {
+      allow read, create, update: if request.auth != null && request.auth.uid == userId;
+      allow delete: if false;
+    }
+
+    match /rooms/{roomId} {
+      // Semua pengguna yang login boleh melihat daftar room
+      allow read: if request.auth != null;
+
+      // Pembuat room harus mengisi hostUid dengan UID-nya sendiri
+      allow create: if request.auth != null
+                    && request.resource.data.hostUid == request.auth.uid
+                    && request.resource.data.memberUids.size() == 1
+                    && request.resource.data.memberUids[0] == request.auth.uid;
+
+      // Join / keluar: hanya daftar anggota yang boleh berubah, dan tidak boleh melebihi batas
+      allow update: if request.auth != null
+                    && request.resource.data.diff(resource.data).affectedKeys()
+                         .hasOnly(['memberUids', 'memberNames'])
+                    && request.resource.data.memberUids.size() <= resource.data.max
+                    && request.resource.data.memberUids.size() == request.resource.data.memberNames.size();
+
+      // Pembuat room atau anggota terakhir yang keluar boleh menghapus room
+      allow delete: if request.auth != null
+                    && (resource.data.hostUid == request.auth.uid
+                        || (resource.data.memberUids.size() == 1
+                            && resource.data.memberUids[0] == request.auth.uid));
+
+      // Chat group (teks, foto, atau video)
+      match /messages/{messageId} {
+        allow read: if request.auth != null;
+        allow create: if request.auth != null
+                      && request.resource.data.senderUid == request.auth.uid
+                      && request.auth.uid in get(/databases/$(database)/documents/rooms/$(roomId)).data.memberUids
+                      && request.resource.data.text is string
+                      && request.resource.data.text.size() <= 1000
+                      && (
+                           (request.resource.data.text.size() > 0
+                            && request.resource.data.get('type', 'text') == 'text')
+                           || (request.resource.data.get('type', '') in ['image', 'video']
+                               && request.resource.data.get('mediaUrl', '') is string
+                               && request.resource.data.get('mediaUrl', '').size() > 0
+                               && request.resource.data.get('mediaUrl', '').size() <= 2048)
+                         );
+        allow update, delete: if false;
+      }
+    }
+  }
+}

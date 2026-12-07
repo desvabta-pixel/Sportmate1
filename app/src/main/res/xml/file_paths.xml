@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Foto / video sementara dari kamera sebelum diunggah -->
+    <cache-path
+        name="chat_media"
+        path="chat/" />
+</paths>

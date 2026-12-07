@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#FF0B63C5</color>
+    <color name="chip_blue">#FF2F6DB5</color>
+    <color name="chip_selected">#FF0D6EFD</color>
+    <color name="grey">#FFD9D9D9</color>
+    <color name="light_grey">#FFE6E6E6</color>
+    <color name="green">#FF00F23C</color>
+    <color name="red">#FFFF0000</color>
+
+    <!-- Tema layar Login / Daftar -->
+    <color name="navy">#FF0B2545</color>
+    <color name="navy_soft">#FF17324D</color>
+    <color name="auth_text">#FF16202C</color>
+    <color name="auth_sub">#FF6B7787</color>
+    <color name="auth_hint">#FF8A94A6</color>
+    <color name="auth_field">#FFF3F5F8</color>
+    <color name="auth_line">#FFE1E7EF</color>
+    <color name="illustration_bg">#FFE8EFF7</color>
+    <color name="illustration_mid">#FFC9D9EA</color>
+    <color name="illustration_soft">#FF9DB4CC</color>
+    <color name="illustration_pale">#FFC0D3E6</color>
+    <color name="success">#FF2BB673</color>
+    <color name="danger">#FFE2574C</color>
+    <color name="bubble_other">#FFF1F4F8</color>
+    <color name="surface_alt">#FFF7F9FC</color>
+</resources>

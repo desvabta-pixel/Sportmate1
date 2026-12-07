@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="200dp"
+    android:viewportWidth="280"
+    android:viewportHeight="200">
+
+    <!-- Blob latar -->
+    <path
+        android:fillColor="@color/illustration_bg"
+        android:pathData="M50,112 C42,68 82,30 140,30 C198,30 238,64 236,110 C234,156 188,180 138,178 C88,176 58,156 50,112 Z" />
+
+    <!-- Titik dekorasi -->
+    <path
+        android:fillColor="@color/illustration_mid"
+        android:pathData="M42,52 C44.76,52 47,54.24 47,57 C47,59.76 44.76,62 42,62 C39.24,62 37,59.76 37,57 C37,54.24 39.24,52 42,52 Z" />
+    <path
+        android:fillColor="@color/illustration_mid"
+        android:pathData="M246,144 C248.21,144 250,145.79 250,148 C250,150.21 248.21,152 246,152 C243.79,152 242,150.21 242,148 C242,145.79 243.79,144 246,144 Z" />
+
+    <!-- Tanaman -->
+    <path
+        android:fillColor="@color/illustration_soft"
+        android:pathData="M68,150 C52,146 44,134 46,120 C61,124 69,136 68,150 Z" />
+    <path
+        android:fillColor="@color/illustration_pale"
+        android:pathData="M68,150 C84,146 92,134 90,120 C75,124 67,136 68,150 Z" />
+    <path
+        android:fillColor="#FF7F9FBE"
+        android:pathData="M68,148 C67,132 73,118 83,110 C89,122 81,140 68,148 Z" />
+    <path
+        android:fillColor="@color/navy_soft"
+        android:pathData="M54,152 H82 L78,176 H58 Z" />
+
+    <!-- Ponsel -->
+    <path
+        android:fillColor="@color/white"
+        android:strokeColor="@color/navy_soft"
+        android:strokeWidth="3"
+        android:pathData="M122,30 H178 C184.63,30 190,35.37 190,42 V158 C190,164.63 184.63,170 178,170 H122 C115.37,170 110,164.63 110,158 V42 C110,35.37 115.37,30 122,30 Z" />
+    <path
+        android:strokeColor="@color/illustration_mid"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M134,42 H166" />
+
+    <!-- Perisai (logo keamanan) -->
+    <path
+        android:fillColor="@color/navy"
+        android:pathData="M150,60 L176,69 V95 C176,110 165,121 150,127 C135,121 124,110 124,95 V69 Z" />
+    <path
+        android:strokeColor="@color/white"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M139,93 L147,101 L162,84" />
+
+    <!-- Baris teks di layar ponsel -->
+    <path
+        android:strokeColor="@color/illustration_mid"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M134,141 H166" />
+    <path
+        android:strokeColor="@color/illustration_mid"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M139,151 H161" />
+    <path
+        android:strokeColor="@color/illustration_mid"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M143,161 H157" />
+
+    <!-- Amplop -->
+    <path
+        android:fillColor="@color/white"
+        android:strokeColor="@color/navy_soft"
+        android:strokeWidth="2.5"
+        android:pathData="M206,55 H238 C240.76,55 243,57.24 243,60 V78 C243,80.76 240.76,83 238,83 H206 C203.24,83 201,80.76 201,78 V60 C201,57.24 203.24,55 206,55 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/navy_soft"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M202,58 L222,71 L242,58" />
+
+    <!-- Orang duduk -->
+    <path
+        android:fillColor="@color/navy"
+        android:pathData="M250,102 C255.52,102 260,106.48 260,112 C260,117.52 255.52,122 250,122 C244.48,122 240,117.52 240,112 C240,106.48 244.48,102 250,102 Z" />
+    <path
+        android:fillColor="@color/navy"
+        android:pathData="M230,174 C230,152 238,130 250,128 C260,130 266,140 268,152 L274,174 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/navy"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M242,146 C234,152 230,160 228,170" />
+</vector>

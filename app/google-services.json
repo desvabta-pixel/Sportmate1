@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "875227403327",
+    "project_id": "pkkb-47361",
+    "storage_bucket": "pkkb-47361.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875227403327:android:03343eb90a26e6a06f548a",
+        "android_client_info": {
+          "package_name": "com.example.sportmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChHKjvLAN-A7Cr1yWeDCb_pJJxB3vCXK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
